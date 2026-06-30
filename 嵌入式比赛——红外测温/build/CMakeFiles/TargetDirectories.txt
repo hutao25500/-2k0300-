@@ -1,0 +1,3 @@
+/home/hutao/桌面/嵌入式比赛——红外测温/build/CMakeFiles/run.dir
+/home/hutao/桌面/嵌入式比赛——红外测温/build/CMakeFiles/edit_cache.dir
+/home/hutao/桌面/嵌入式比赛——红外测温/build/CMakeFiles/rebuild_cache.dir

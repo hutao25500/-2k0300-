@@ -1,0 +1,13 @@
+[Unit]
+Description=SD16W Infrared USB Viewer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/sd16w_viewer --dev /dev/ttyUSB0 --baud 8000000 --port 8080 --gray
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
